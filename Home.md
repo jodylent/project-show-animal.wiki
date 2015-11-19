@@ -9,5 +9,6 @@ The goal of Project Show Animal is to provide the tools to stop treating your la
 Project Show Animal wants to make recovery from a disaster so easy that you practice it every week, and perhaps one day every day. This is continuous delivery of your most important tools to ensure you are always ready to work.
 
 There are just two steps:
+
 1. Cleanly Install OSX.
 2. Boxen up you machine.
