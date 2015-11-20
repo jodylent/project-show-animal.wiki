@@ -1,0 +1,1 @@
+* Interesting [video](https://www.youtube.com/watch?v=nmGDG4hgg5A) about creating NetBoot images.
