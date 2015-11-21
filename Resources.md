@@ -1,2 +1,3 @@
 * Interesting [video](https://www.youtube.com/watch?v=nmGDG4hgg5A) about creating NetBoot images.
 * MacObserver [article](http://www.macobserver.com/tmo/article/the-complete-guide-to-an-os-x-clean-install-of-el-capitan) on clean install.
+* MacWorld [article](http://www.macworld.com/article/2981585/operating-systems/how-to-make-a-bootable-os-x-10-11-el-capitan-installer-drive.html) on making an install disk.
