@@ -7,17 +7,15 @@
  6. The installer is now in `/Applications` for instance `/Applications/Install OS X El Capitan.app/ `
 1. Make bootable OSX Installer, 2 options:
   * Local Drive:
-    0. Attach drive with >=8GB space
+    0. Attach drive with >=8GB partition available
       * As an alternative you can create a partition of your existing internal drive
     1. Open Disc Utility
-    2. Select attached drive
+    2. Select attached drive/partition
     3. Select Erase tab
     4. Select "Mac OS Extended (Case-sensitive, Journaled)" in the "Format" dropdown
     5. Leave the name as "Untitled"
     6. Click "Erase..."
     7. Click "Erase"
-  * Internal Partition (High Level)
-    1. Create Partition in Disk Utility >=8GB
-    2. Install OS X Installer on new Partition
+    8. In Terminal execute `sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction`
   * Netboot (Incomplete)
     1. Get an OS X Server
