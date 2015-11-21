@@ -1,1 +1,2 @@
 * Interesting [video](https://www.youtube.com/watch?v=nmGDG4hgg5A) about creating NetBoot images.
+* MacObserver [article](http://www.macobserver.com/tmo/article/the-complete-guide-to-an-os-x-clean-install-of-el-capitan) on clean install.
