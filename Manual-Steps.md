@@ -19,3 +19,6 @@
     8. In Terminal execute `sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction`
   * Netboot (Incomplete)
     1. Get an OS X Server
+
+## Notes.
+I am not sure you need to format the drive beforehand. As `creatinstallmedia` claims it is erasing the disk. All instructions on the internet say to do this, but all it does is give you a known disk name to start with.
