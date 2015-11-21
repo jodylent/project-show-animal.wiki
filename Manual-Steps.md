@@ -14,9 +14,8 @@
     3. Select Erase tab
     4. Select "Mac OS Extended (Case-sensitive, Journaled)" in the "Format" dropdown
     5. Leave the name as "Untitled"
-  * External Drive, >=8GB (Work In Progress)
-    1. Format
-    2. Install Installer
+    6. Click "Erase..."
+    7. Click "Erase"
   * Internal Partition (High Level)
     1. Create Partition in Disk Utility >=8GB
     2. Install OS X Installer on new Partition
