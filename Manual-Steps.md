@@ -5,7 +5,7 @@
  4. Wait for download (El Capitan is 6.17GB)
  5. Quit OS X Installer when it starts after download
  6. The installer is now in `/Applications` for instance `/Applications/Install OS X El Capitan.app/ `
-1. Make bootable OSX Installer, 2 options:
+1. Make bootable OSX Installer:
  0. Attach drive with >=8GB partition available
    * As an alternative you can create a partition of your existing internal drive
  1. Open Disc Utility
@@ -16,7 +16,9 @@
  6. Click "Erase..."
  7. Click "Erase"
  8. In Terminal execute `sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction`
-
+2. Reboot Mac with Option (⌥) Key held down to select startup disk
+3. Select the installer disk
+4. Begin the install process
 ## Notes
 I am not sure you need to format the drive beforehand. As `creatinstallmedia` claims it is erasing the disk. All instructions on the internet say to do this, but all it does is give you a known disk name to start with.
 
