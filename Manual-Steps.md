@@ -16,8 +16,11 @@
  6. Click "Erase..."
  7. Click "Erase"
  8. In Terminal execute `sudo /Applications/Install\ OS\ X\ El\ Capitan.app/Contents/Resources/createinstallmedia --volume /Volumes/Untitled --applicationpath /Applications/Install\ OS\ X\ El\ Capitan.app --nointeraction`
-2. *Need to erase master disk or something.*
-2. Reboot Mac with Option (⌥) Key held down to select startup disk
+2. Reboot Mac with Command(⌘) + R held down to restart in recovery
+2. Select Disk Utility
+2. Erase Main Drive
+3. Return to main menu
+3. Begin install
 3. Select the installer disk
 4. Begin the install process
 ## Notes
